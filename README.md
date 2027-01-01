@@ -44,4 +44,13 @@ I'm passionate about programming, technology, and learning new things. I enjoy e
 - Learn new technologies.
 - Contribute to open-source projects.
 
+## 🚀 My Projects
+
+### 🎓 Student Grade Calculator
+A beginner-friendly Java program that calculates student marks, percentage, and grades.
+
+**Technologies:** Java
+
+[View Project](./StudentGradeCalculator.java)
+
 
