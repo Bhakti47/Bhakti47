@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi, I'm Bhakti Tatkare!
 
-<!--
-**Bhakti47/Bhakti47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer | Tech Enthusiast 🚀
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about programming, technology, and learning new things. I enjoy exploring different programming languages and improving my coding skills.
+
+---
+
+### 🌱 About Me
+
+- 🎓 Interested in Software Development.
+- 💻 Currently learning Java and Python.
+- 📱 Exploring Flutter Development.
+- 🌐 Learning Web Development.
+- 🎯 My goal is to become a skilled Software Developer.
+- ✨ Always ready to learn something new!
+
+### 🛠️ Languages and Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,flutter,mysql,git,github" />
+</p>
+
+### 📚 Currently Learning
+
+- Java Programming
+- Python Programming
+- Flutter
+- HTML & CSS
+- Database Management
+
+### 🎯 My Goals
+
+- Build my first programming projects.
+- Practice coding regularly.
+- Improve problem-solving skills.
+- Learn new technologies.
+- Contribute to open-source projects.
+
+
